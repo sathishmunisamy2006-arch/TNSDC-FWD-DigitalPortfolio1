@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>sathish | Student Digital Portfolio</title>
+  <meta name="description" content="sathish's student portfolio — projects, skills, education, certificates, and contact." />
+  <meta name="author" content=sathish.M" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f4f9;
+      color: #333;
+    }
+    header {
+      background: #222;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+    }
+    .container {
+      width: 90%;
+      max-width: 1000px;
+      margin: 20px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+    }
+    .profile {
+      text-align: center;
+    }
+    .profile img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 3px solid #222;
+    }
+    .profile h2 {
+      margin: 10px 0 5px;
+    }
+    .section {
+      margin-top: 30px;
+    }
+    .section h3 {
+      border-bottom: 2px solid #222;
+      padding-bottom: 5px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li::before {
+      content: "✔ ";
+      color: green;
+    }
+    footer {
+      text-align: center;
+      padding: 10px;
+      background: #222;
+      color: #fff;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>sathish.M</h1>
+    <p>Student | Aspiring Developer</p>
+  </header>
+
+  <div class="container">
+    <!-- Profile -->
+    <div class="profile">
+      <img src="https://i.postimg.cc/Y0NLg7Kk/jelow-20241206-0001.jpg" alt="sathish.M Photo">
+      <h2>sathish.M</h2>
+      <p>Email: <a href="mailto:sathishmunisamy2006@gmail.com">sathishmunisamy2006@gmail.com</a></p>
+      <p>Phone: +91 9843335033</p>
+    </div>
+
+    <!-- About -->
+    <div class="section">
+      <h3>About Me</h3>
+      <p>Hello! I’m <b>sathish.M</b>, currently pursuing <b>B.Sc Computer Science</b> at SSS College of Arts & Science, Arcot.  
+      I am passionate about <b>web development, coding, and technology</b>. My goal is to build user-friendly and innovative digital solutions.</p>
+    </div>
+
+    <!-- Skills -->
+    <div class="section">
+      <h3>Skills</h3>
+      <ul>
+        <li>HTML, CSS, JavaScript</li>
+        <li>Python Basics</li>
+        <li>Problem Solving</li>
+        <li>Communication Skills</li>
+        <li>Database Fundamentals</li>
+        <li>Team Collaboration</li>
+      </ul>
+    </div>
+
+    <!-- Education -->
+    <div class="section">
+      <h3>Education</h3>
+      <p><b>B.Sc Computer Science</b> - SSS College of Arts & Science, Arcot (Ongoing)</p>
+      <p><b>Higher Secondary</b> - C.S.I goodlet Hr Sec School</p>
+    </div>
+
+    <!-- Certificates -->
+    <div class="section">
+      <h3>Certificates</h3>
+      <ul>
+        <li>Certificate in Python Programming – NPTEL</li>
+        <li>Web Development Workshop – SSS College</li>
+        <li>Certificate in C Programming – Spoken Tutorial (IIT Bombay)</li>
+        <li>Participation Certificate – Hackathon 2024</li>
+      </ul>
+    </div>
+
+    <!-- Projects -->
+    <div class="section">
+      <h3>Projects</h3>
+      <ul>
+        <li><b>Student Portfolio Website</b> – Created a personal digital portfolio using HTML, CSS, and JavaScript.</li>
+        <li><b>Online Book Store</b> – Mini project using HTML, CSS, and basic JavaScript.</li>
+        <li><b>College Attendance System</b> – Simple database management using SQL.</li>
+      </ul>
+    </div>
+
+    <!-- Achievements -->
+    <div class="section">
+      <h3>Achievements</h3>
+      <ul>
+        <li>Top 10 in Intercollege Coding Contest (2024)</li>
+        <li>Class Representative for B.Sc Computer Science</li>
+        <li>Organized Coding Club activities in College</li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="section">
+      <h3>Contact</h3>
+      <p>Email: <a href="mailto:sathishmunisamy2006@gmail.com">sathishmunisamy2006@gmail.com</a></p>
+      <p>Phone: +91 9843335033</p>
+      <p>GitHub: <a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a></p>
+      <p>LinkedIn: <a href="https://linkedin.com/in/yourusername" target="_blank">linkedin.com/in/yourusername</a></p>
+    </div>
+  </div>
+
+  <footer>
+    <p>© <span id="year"></span> sathish. M| All Rights Reserved</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
